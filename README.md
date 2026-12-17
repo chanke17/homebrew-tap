@@ -4,9 +4,9 @@ Official Homebrew tap for [**KuroCat**](https://kurocat.cc/) — a free, open-so
 
 ## Quick Links / 官方入口
 
-- **Official Website / 官方网站**: https://kurocat.cc
-- **Skin & Plugin Workshop / 皮肤与插件工坊**: https://workshop.kurocat.cc
-- **Source Code & Releases / 源码与发布**: https://github.com/chanke17/KuroCat
+- **Official Website / 官方网站**: [KuroCat 官网 (kurocat.cc)](https://kurocat.cc/)
+- **Skin & Plugin Workshop / 皮肤与插件工坊**: [workshop.kurocat.cc](https://workshop.kurocat.cc/)
+- **Source Code & Releases / 源码与发布**: [github.com/chanke17/KuroCat](https://github.com/chanke17/KuroCat)
 
 ## Install (English)
 
@@ -42,7 +42,7 @@ brew uninstall --zap --cask kurocat
 
 ## 安装说明（简体中文）
 
-[**KuroCat（小黑猫桌宠）**](https://kurocat.cc) 是一款开源、免费、纯原生 Swift / CoreGraphics 编写的 2.5D 桌面键鼠桌宠与 OBS 直播透明叠加工具（零 Electron、零 Tauri）。
+[**KuroCat（小黑猫桌宠）**](https://kurocat.cc/) 是一款开源、免费、纯原生 Swift / CoreGraphics 编写的 2.5D 桌面键鼠桌宠与 OBS 直播透明叠加工具（零 Electron、零 Tauri）。
 
 ### 通过 Homebrew 安装
 
@@ -73,6 +73,6 @@ brew uninstall --zap --cask kurocat
 
 ### 相关链接
 
-- 官方网站：https://kurocat.cc
-- 皮肤与插件工坊：https://workshop.kurocat.cc
-- GitHub 主仓库与完整发行版：https://github.com/chanke17/KuroCat
+- 官方网站：[KuroCat 官网 (kurocat.cc)](https://kurocat.cc/)
+- 皮肤与插件工坊：[workshop.kurocat.cc](https://workshop.kurocat.cc/)
+- GitHub 主仓库与完整发行版：[github.com/chanke17/KuroCat](https://github.com/chanke17/KuroCat)
