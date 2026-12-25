@@ -7,6 +7,7 @@ Official Homebrew tap for [**KuroCat**](https://kurocat.cc/) — a free, open-so
 - **Official Website / 官方网站**: [KuroCat 官网 (kurocat.cc)](https://kurocat.cc/)
 - **Skin & Plugin Workshop / 皮肤与插件工坊**: [workshop.kurocat.cc](https://workshop.kurocat.cc/)
 - **Source Code & Releases / 源码与发布**: [github.com/chanke17/KuroCat](https://github.com/chanke17/KuroCat)
+- **PotePup (Dog Companion / 狗狗桌宠)**: [PotePup 官网](https://chanke17.github.io/PotePup/) · [github.com/chanke17/PotePup](https://github.com/chanke17/PotePup) (`brew install --cask chanke17/tap/potepup`)
 
 ## Install (English)
 
@@ -76,3 +77,4 @@ brew uninstall --zap --cask kurocat
 - 官方网站：[KuroCat 官网 (kurocat.cc)](https://kurocat.cc/)
 - 皮肤与插件工坊：[workshop.kurocat.cc](https://workshop.kurocat.cc/)
 - GitHub 主仓库与完整发行版：[github.com/chanke17/KuroCat](https://github.com/chanke17/KuroCat)
+- PotePup（同作者开源狗狗桌宠）：[PotePup 官网](https://chanke17.github.io/PotePup/) · `brew install --cask chanke17/tap/potepup`
